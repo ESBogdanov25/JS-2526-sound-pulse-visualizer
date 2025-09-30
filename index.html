@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Sound Pulse Visualizer</title>
+
+        <link rel="stylesheet" href="assets/css/style.css"/>
+    </head>
+    <body>
+    <header class="header">
+        <h1>Sound Pulse Visualizer</h1>
+
+        <div class="controls">
+            <button id="mic-btn">Use Microphone</button>
+            <input type="file" id="file-input" accept="audio/*" />
+            <label>Particle Count: <input type="range" id="particle-count" min="50" max="500" value="200"></label>
+            <label>Amplitude Scale: <input type="range" id="amp-scale" min="1" max="10" value="3"></label>
+            <button id="clear-btn">Clear Visuals</button>
+        </div>
+    </header>
+
+    <main class="stage">
+        <canvas id="canvas"></canvas>
+    </main>
+
+    <footer class="footer">
+        <div>Real-time audio visualizer with particles reacting to music or mic input.</div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+    </body>
+</html>
